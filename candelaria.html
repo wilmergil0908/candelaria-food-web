@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candelaria Food - Auténtica Comida China</title>
+    <link rel="stylesheet" href="candelaria.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Additional styles for the logo */
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .nav-logo img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .nav-logo-text h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .nav-logo-text span {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-logo img {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .nav-logo-text h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo.jpg-ds3cqB0JUttgs2DmUSMQQ5C3WuJ8Jy.jpeg" alt="Candelaria Food Logo">
+                    <div class="nav-logo-text">
+                        <h2>Candelaria Food</h2>
+                        <span>中餐厅</span>
+                    </div>
+                </div>
+                                
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu" class="nav-link">Menú</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#combos" class="nav-link">Combos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                    <div class="nav-toggle" id="nav-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Bienvenidos a Candelaria Food</h1>
+                <p class="hero-subtitle">Auténtica cocina china con sabores tradicionales y modernos</p>
+                <p class="hero-description">Descubre los mejores platos de la gastronomía china preparados con ingredientes frescos y recetas ancestrales</p>
+                <a href="#menu" class="hero-btn">Ver Menú</a>
+            </div>
+            <div class="hero-image">
+                <img src="rest.png" alt="Comida China Deliciosa">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <p class="section-subtitle">Platos individuales preparados con amor y tradición</p>
+                        
+            <div class="menu-grid">
+                <div class="menu-item" data-aos="fade-up">
+                    <img src="pollokung.JPG" alt="Pollo Kung Pao">
+                    <div class="menu-content">
+                        <h3>Pollo Kung Pao</h3>
+                        <p>Pollo salteado con maní, vegetales y salsa picante tradicional</p>
+                        <div class="menu-price">$12.99</div>
+                        <button class="add-to-cart-btn" data-name="Pollo Kung Pao" data-price="12.99" data-image="/pollokung.JPG">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="polloagridulce.jpg" alt="Pollo Agridulce">
+                    <div class="menu-content">
+                        <h3>Pollo Agridulce</h3>
+                        <p>Trozos de pollo crujiente con pimientos en salsa agridulce</p>
+                        <div class="menu-price">$14.99</div>
+                        <button class="add-to-cart-btn" data-name="Pollo Agridulce" data-price="14.99" data-image="/polloagridulce.jpg">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="costillitas_chinas_18287_600.jpg" alt="Costillas de cerdo en BBQ">
+                    <div class="menu-content">
+                        <h3>Costillas de cerdo en BBQ</h3>
+                        <p>Tierna carne de cerdo glaseada con salsa BBQ y acompañada de arroz frito</p>
+                        <div class="menu-price">$15.99</div>
+                        <button class="add-to-cart-btn" data-name="Costillas de cerdo en BBQ" data-price="15.99" data-image="/costillitas_chinas_18287_600.jpg">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="arroz frito.jpg" alt="Arroz Frito">
+                    <div class="menu-content">
+                        <h3>Arroz Frito Especial</h3>
+                        <p>Arroz frito con huevo, jamón, camarones y vegetales mixtos</p>
+                        <div class="menu-price">$10.99</div>
+                        <button class="add-to-cart-btn" data-name="Arroz Frito Especial" data-price="10.99" data-image="/arroz frito.jpg">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="lumpi.jpg" alt="Lumpias">
+                    <div class="menu-content">
+                        <h3>Lumpias</h3>
+                        <p>Crujientes rollitos rellenos de vegetales frescos (4 piezas)</p>
+                        <div class="menu-price">$8.99</div>
+                        <button class="add-to-cart-btn" data-name="Lumpias" data-price="8.99" data-image="/lumpi.jpg">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="sopawonton.jpg" alt="Sopa Wonton">
+                    <div class="menu-content">
+                        <h3>Sopa Wonton</h3>
+                        <p>Deliciosa sopa con wontons rellenos de cerdo y camarones</p>
+                        <div class="menu-price">$9.99</div>
+                        <button class="add-to-cart-btn" data-name="Sopa Wonton" data-price="9.99" data-image="/sopawonton.jpg">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Combos Section -->
+    <section class="combos" id="combos">
+        <div class="container">
+            <h2 class="section-title">Combos Especiales</h2>
+            <p class="section-subtitle">Perfectas combinaciones para compartir y disfrutar</p>
+                        
+            <div class="combos-grid">
+                <div class="combo-item" data-aos="fade-up">
+                    <img src="/envase.png" alt="Combo Familiar">
+                    <div class="combo-content">
+                        <h3>Combo 1</h3>
+                        <div class="combo-description">
+                            <p><strong>Incluye:</strong></p>
+                            <p class="combo-note">3 envases de arroz con pollo y omelet </p>
+                        </div>
+                        <div class="combo-price">
+                            <span class="original-price">$12.00</span>
+                            <span class="combo-price-final">$7.00</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Combo Familiar" data-price="49.99" data-image="/envase.png">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="combo-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="envase.png" alt="Combo para Dos">
+                    <div class="combo-content">
+                        <h3>Promo 2</h3>
+                        <div class="combo-description">
+                            <p><strong>Incluye:</strong></p>
+                            <p class="combo-note">3 envases de arroz con camarones </p>
+                        </div>
+                        <div class="combo-price">
+                            <span class="original-price">$13.00</span>
+                            <span class="combo-price-final">$10.00</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Combo para Dos" data-price="27.99" data-image="/envase.png">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+                <div class="combo-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="/envase.png" alt="Combo Vegetariano">
+                    <div class="combo-content">
+                        <h3>Combo Vegetariano</h3>
+                        <div class="combo-description">
+                            <p><strong>Incluye:</strong></p>
+                            <p class="combo-note">3 envases de arroz con jamon y pollo</p>
+                        </div>
+                        <div class="combo-price">
+                            <span class="original-price">$12.00</span>
+                            <span class="combo-price-final">$9.00</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Combo Vegetariano" data-price="24.99" data-image="/envase.png">
+                            Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2 class="section-title">Sobre Nosotros</h2>
+                    <p>Candelaria Food nació del sueño de compartir los auténticos sabores de la cocina china con nuestra comunidad. Desde 2015, hemos estado sirviendo platos tradicionales preparados con recetas familiares que han pasado de generación en generación.</p>
+                    <p>Nuestro chef principal, con más de 20 años de experiencia en la gastronomía china, se asegura de que cada plato mantenga la autenticidad y calidad que nos caracteriza. Utilizamos ingredientes frescos y técnicas tradicionales para crear experiencias culinarias únicas.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-utensils"></i>
+                            <h4>Recetas Tradicionales</h4>
+                            <p>Auténticas recetas familiares chinas</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Ingredientes Frescos</h4>
+                            <p>Solo los mejores ingredientes del mercado</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>Hecho con Amor</h4>
+                            <p>Cada plato preparado con dedicación</p>
+                        </div>
+                    </div>
+                </div>
+                                
+                <div class="about-image" data-aos="fade-left">
+                    <img src="chef.jpg" alt="Nuestro Chef">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">¿Tienes alguna pregunta? ¡Nos encantaría escucharte!</p>
+                        
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Pincipal la Candelaria<br>Ciudad, Caracas 1000</p>
+                        </div>
+                    </div>
+                                        
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>0212-4313435</p>
+                        </div>
+                    </div>
+                                        
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>candelariafood@gmail.com</p>
+                        </div>
+                    </div>
+                                        
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lun - Dom: 11:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Síguenos</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/candelariafoods?mibextid=wwXIfr&rdid=QvmfdynXMSd0bprc&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Z2MyCtKhk%2F%3Fmibextid%3DwwXIfr#"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/candelariafoods/"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@candelaria.foods?is_from_webapp=1&sender_device=pc"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" data-aos="fade-left" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Tu Email" required>
+                    </div>
+                                        
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Tu Teléfono">
+                    </div>
+                                        
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Tu Mensaje" rows="5" required></textarea>
+                    </div>
+                                        
+                    <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <a href="https://wa.me/584121721807" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+    </a>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Candelaria Food</h3>
+                    <p>Auténtica cocina china desde 2020. Sabores tradicionales que conquistan corazones.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#combos">Combos</a></li>
+                        <li><a href="#about">Sobre Nosotros</a></li>
+                    </ul>
+                </div>
+                                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-phone"></i> 0212-4313435</p>
+                    <p><i class="fas fa-envelope"></i> candelariafood@gmail.com</p>
+                </div>
+            </div>
+                        
+            <div class="footer-bottom">
+                <p>&copy; 2024 Candelaria Food. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Carrito de Compras</h3>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+                
+        <div class="cart-items" id="cart-items">
+        </div>
+                
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0.00</span></strong>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Proceder al Pago</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <script src="candelaria.js"></script>
+    <img src="img" alt="Logo">
+</body>
+</html>
